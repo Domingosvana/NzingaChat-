@@ -1,10 +1,20 @@
-# NzingaChat 🤖✨
+# NzingaChat 
 
 **NzingaChat** é um assistente de Inteligência Artificial multimodal de alto desempenho para Android. Focado em produtividade e criatividade, o app integra o poder do **Google Gemini** com uma arquitetura robusta e sincronização em tempo real.
 
 ---
 
 ## 📱 Visual do Projeto
+
+
+## 🎬 Demo em Ação
+
+<div align="center">
+  <img src="screenshots/nzingachatvideo.gif" alt="Demo do NzingaChat" width="300"/>
+</div>
+
+---
+
 
 | Tela Inicial | Interface de Chat | Galeria de Criações |
 |:---:|:---:|:---:|
